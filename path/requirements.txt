@@ -1,11 +1,11 @@
-pandas>=3.1.1
+pandas>=3.1.2
 numpy>=2.5.5
 matplotlib>=3.11.2
 seaborn>=0.13.2
 networkx>=3.7
 python-louvain>=0.16
 adjustText>=1.4.0
-plotly>=7.1.0
+plotly>=7.2.0
 holoviews>=1.23.2
 bokeh>=3.10.2
 scipy>=1.18.1
