@@ -40,8 +40,13 @@ component the design targets is [`../DE/`](../DE/README.md).
 
 ## Media
 
-`videos/` holds rendered media referenced by the series, such as
-`videos/DE.gif` (the Discovery Engine interaction animation).
+`videos/` holds rendered media referenced by the series. The Discovery Engine
+interaction animation, [DE.gif](https://github.com/ActiveInferenceInstitute/Research-Discovery-Engine/releases/download/large-files-v1/DE.gif)
+(7.2 MB), is kept out of the repository and attached to the
+[`large-files-v1`](https://github.com/ActiveInferenceInstitute/Research-Discovery-Engine/releases/tag/large-files-v1)
+release. Restore it to `videos/DE.gif` (gitignored) with
+[`scripts/fetch_release_assets.sh`](../scripts/fetch_release_assets.sh), which
+checks its SHA-256 against [`videos/release-manifest.tsv`](videos/release-manifest.tsv).
 
 ## Related documentation
 

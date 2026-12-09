@@ -16,3 +16,6 @@ __pycache__/
 # IDE files
 .vscode/
 .idea/
+# Media kept out of the repository (see Docs/videos/release-manifest.tsv);
+# scripts/fetch_release_assets.sh restores it from the large-files-v1 release.
+Docs/videos/DE.gif
