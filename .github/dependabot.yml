@@ -31,16 +31,6 @@ updates:
     cooldown:
       default-days: 7
   - package-ecosystem: pip
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      python-root:
-        patterns:
-          - "*"
-    cooldown:
-      default-days: 7
-  - package-ecosystem: pip
     directory: /path
     schedule:
       interval: weekly
