@@ -7,7 +7,7 @@ identity grammar. The schema below is an unmodified copy from that revision.
 ## Member facts
 
 - Gate: `./run.sh <arm>`; the executable tasks are in [the sidecar](../../.aii/config.yaml).
-- Arms: `fast build website docs gnn lint types metrics all strict`.
+- Arms: `fast build website python docs gnn lint types metrics all strict`.
 - Docs index: [`Docs/documentation-index.md`](../documentation-index.md).
 - Manuscript command: none.
 - GNN pin: [`.github/gnn-pin.json`](../../.github/gnn-pin.json).
@@ -17,14 +17,16 @@ identity grammar. The schema below is an unmodified copy from that revision.
 ## Pinned canonical artifacts
 
 Source: ActiveInferenceJournal revision `d8ec888a8f3051a66bed9af047ee4b206050bdce`.
-The identity schema, checker and drift selftest are copied byte-for-byte. The
-existing GNN pin already matches the contract; it is not replaced.
+The identity schema, checker and drift selftest are copied byte-for-byte.
+This repository tracks its [GNN importer pin](../../.github/GNN.md) separately.
+When changing the pin, update the SHA-256 of `.github/gnn-pin.json` below and
+run both `./run.sh docs` and `./run.sh gnn`.
 
 ```text
 record-identity.schema.json  84f6c4df6efc3f15f0d8a9a05c8aabd0cbdc08b0f4feac5fcc8ae860a81e306b
 identity.py  847328ff163fa90c869495164869caf4e83313748e8a444dbab8d4e459b11074
 identity_selftest.py  bf029061b62c0b1d0275d71126fc7f962242ee7d32847958dc481fc2877fbe49
-gnn-pin.json  eb83f7f1b73eb31e116bd05b1f457dd07e6874a2a4ba0e9e95e5bc91f094cd55
+gnn-pin.json  b47c1d77ad9a3e4d08ada1a3e631f0b677b8e4f50a5b68ba25052d161925776e
 ```
 
 `./run.sh docs` runs the copied lead checker with explicit `--schema` and
