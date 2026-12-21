@@ -44,7 +44,6 @@
 | `resnei` | `code` | Flask ResNei prototype. |
 | `website_explore_the_unknown` | `code` | Next.js website prototype. |
 | `Docs` | `doc` | Numbered Discovery Engine system-design series. |
-| `requirements.txt` | `code` | Root Python requirements. |
 
 ## Portable tasks
 
