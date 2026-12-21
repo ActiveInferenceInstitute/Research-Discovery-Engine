@@ -1,7 +1,7 @@
 # AII sidecar — InstituteOS metadata. Schema: aii_platform.aii_sidecar
 meta:
   sidecar_version: 1.2.1
-  updated: '2026-11-12'
+  updated: '2026-12-09'
 repo:
   name: Research-Discovery-Engine
   slug: research-discovery-engine
@@ -46,9 +46,6 @@ artifacts:
 - path: Docs
   kind: doc
   description: Numbered Discovery Engine system-design series.
-- path: requirements.txt
-  kind: code
-  description: Root Python requirements.
 provenance:
   license: CC-BY-4.0
   citation:
